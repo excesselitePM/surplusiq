@@ -1,23 +1,5 @@
 [
   {
-    "county_id": "miami-dade-fl",
-    "county_name": "Miami-Dade",
-    "state": "FL",
-    "case_number": "2021-025370-CA-01",
-    "address": "3800 SW 1 ST",
-    "sale_date": "2026-11-30",
-    "sold_to": "3rd Party Bidder",
-    "former_surplus": 381349.44,
-    "kill_label": "Sale cancelled/vacated",
-    "kill_signals": [
-      "sale_issue",
-      "bankruptcy_resolved"
-    ],
-    "kill_detail": "sale vacated/cancelled (hard kill): 'Order to Cancel Sale Date'",
-    "docket_url": "https://www2.miamidadeclerk.gov/ocs/",
-    "source_url": "https://www.miamidade.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/30/2026"
-  },
-  {
     "county_id": "cuyahoga-oh",
     "county_name": "Cuyahoga",
     "state": "OH",
@@ -31,8 +13,112 @@
       "sold_to_plaintiff"
     ],
     "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $94,328.",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=64HM4CrAYC0PXxfDogMCjIeCyAHcsJ4GMGDNgdKHNBs1",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=64HM4CrAYC0PXxfDogMCjNJV9JyXeRoEyAEFt3o8Ij81",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/30/2026"
+  },
+  {
+    "county_id": "cuyahoga-oh",
+    "county_name": "Cuyahoga",
+    "state": "OH",
+    "case_number": "CV24994631 (67982)",
+    "address": "1592 LANDER ROAD",
+    "sale_date": "2026-12-07",
+    "sold_to": "Plaintiff",
+    "former_surplus": 75264.18,
+    "kill_label": "Sold to plaintiff",
+    "kill_signals": [
+      "sold_to_plaintiff"
+    ],
+    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $75,264.",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=da8ipb4f_ToZvVv7qAc1D5SxhShY1m1FGOTxK-9bCLc1",
+    "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW"
+  },
+  {
+    "county_id": "montgomery-oh",
+    "county_name": "Montgomery",
+    "state": "OH",
+    "case_number": "2019 CV 01725 (0)",
+    "address": "3928 STRATHMOOR DRIVE",
+    "sale_date": "2026-11-20",
+    "sold_to": "Plaintiff",
+    "former_surplus": 73991.07999999999,
+    "kill_label": "Sold to plaintiff",
+    "kill_signals": [
+      "sold_to_plaintiff"
+    ],
+    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $73,991.",
+    "docket_url": "https://pro.mcohio.org/",
+    "source_url": "https://montgomery.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/20/2026"
+  },
+  {
+    "county_id": "hamilton-oh",
+    "county_name": "Hamilton",
+    "state": "OH",
+    "case_number": "A2504461 (12317)",
+    "address": "5133 WINTON RIDGE LANE",
+    "sale_date": "2026-11-18",
+    "sold_to": "Plaintiff",
+    "former_surplus": 73700.0,
+    "kill_label": "Sold to plaintiff",
+    "kill_signals": [
+      "sold_to_plaintiff"
+    ],
+    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $73,700.",
+    "docket_url": "",
+    "source_url": "https://hamilton.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/18/2026"
+  },
+  {
+    "county_id": "montgomery-oh",
+    "county_name": "Montgomery",
+    "state": "OH",
+    "case_number": "2025 CV 03166 (0)",
+    "address": "Property Address:\t6630 LOBLOLLY DRIVE",
+    "sale_date": "2026-11-13",
+    "sold_to": "3rd Party Bidder",
+    "former_surplus": 72100.0,
+    "kill_label": "Debt exceeds sale",
+    "kill_signals": [
+      "motion_to_vacate"
+    ],
+    "kill_detail": "conservative debt $341,916 \u2265 sale $220,100 \u2014 NO surplus (principal $266,765 + interest $48,474 + junior $0 + buffer $26,677)",
+    "docket_url": "https://pro.mcohio.org/",
+    "source_url": "https://montgomery.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/13/2026"
+  },
+  {
+    "county_id": "montgomery-oh",
+    "county_name": "Montgomery",
+    "state": "OH",
+    "case_number": "2026 CV 01621 (0)",
+    "address": "213 E DOROTHY LANE",
+    "sale_date": "2026-12-04",
+    "sold_to": "Plaintiff",
+    "former_surplus": 70400.0,
+    "kill_label": "Sold to plaintiff",
+    "kill_signals": [
+      "sold_to_plaintiff"
+    ],
+    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $70,400.",
+    "docket_url": "https://pro.mcohio.org/",
+    "source_url": "https://montgomery.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
+  },
+  {
+    "county_id": "montgomery-oh",
+    "county_name": "Montgomery",
+    "state": "OH",
+    "case_number": "2025 CV 06254 (0)",
+    "address": "2136 OTTELLO AVE",
+    "sale_date": "2026-11-13",
+    "sold_to": "3rd Party Bidder",
+    "former_surplus": 69100.0,
+    "kill_label": "Debt exceeds sale",
+    "kill_signals": [
+      "bankruptcy",
+      "sale_vacated",
+      "motion_to_vacate"
+    ],
+    "kill_detail": "conservative debt $209,276 \u2265 sale $129,100 \u2014 NO surplus (principal $172,781 + interest $19,218 + junior $0 + buffer $17,278)",
+    "docket_url": "https://pro.mcohio.org/",
+    "source_url": "https://montgomery.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/13/2026"
   },
   {
     "county_id": "summit-oh",
@@ -50,25 +136,6 @@
     "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $63,284.",
     "docket_url": "https://clerk.summitoh.net/PublicSite/CaseDetail.aspx",
     "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
-  },
-  {
-    "county_id": "cuyahoga-oh",
-    "county_name": "Cuyahoga",
-    "state": "OH",
-    "case_number": "CV21955972 (67303)",
-    "address": "Property Address:\t16310 SOUTH WOODLAND AVE",
-    "sale_date": "2026-11-09",
-    "sold_to": "Plaintiff",
-    "former_surplus": 58633.0,
-    "kill_label": "Debt exceeds sale",
-    "kill_signals": [
-      "sale_vacated",
-      "motion_to_vacate",
-      "bankruptcy"
-    ],
-    "kill_detail": "conservative debt $736,271 \u2265 sale $725,300 \u2014 NO surplus (principal $564,247 + interest $115,599 + junior $0 + buffer $56,425)",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=uSfCMaTOsOSul9P9k4YRiz-goarMbhZUqkDtVt2hxG01",
-    "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/09/2026"
   },
   {
     "county_id": "orange-fl",
@@ -99,8 +166,25 @@
     "kill_label": "Debt exceeds sale",
     "kill_signals": [],
     "kill_detail": "true surplus only $-31,325 after debt verification",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=chBGXtk-smCHzPxAidQurZgNfilyqPWMZ8d4QRWOE1c1",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=chBGXtk-smCHzPxAidQurf-14GOBZHhPL9p4IBrJXkk1",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/23/2026"
+  },
+  {
+    "county_id": "montgomery-oh",
+    "county_name": "Montgomery",
+    "state": "OH",
+    "case_number": "2025 CV 04195 (0)",
+    "address": "605 LEXINGTON AVE",
+    "sale_date": "2026-11-20",
+    "sold_to": "Plaintiff",
+    "former_surplus": 47782.08,
+    "kill_label": "Sold to plaintiff",
+    "kill_signals": [
+      "sold_to_plaintiff"
+    ],
+    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $47,782.",
+    "docket_url": "https://pro.mcohio.org/",
+    "source_url": "https://montgomery.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/20/2026"
   },
   {
     "county_id": "cuyahoga-oh",
@@ -116,7 +200,7 @@
       "sold_to_plaintiff"
     ],
     "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $47,750.",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=1pWf7e8UifS3n4VBkBDnczh10lhaWtkOhRriBCn9p701",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=1pWf7e8UifS3n4VBkBDnc7vmp1CMrk-AtQLXJohXvvE1",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/23/2026"
   },
   {
@@ -152,40 +236,6 @@
     "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/20/2026"
   },
   {
-    "county_id": "miami-dade-fl",
-    "county_name": "Miami-Dade",
-    "state": "FL",
-    "case_number": "2024-003632-CA-01",
-    "address": "515 NW 115 ST",
-    "sale_date": "2026-11-30",
-    "sold_to": "3rd Party Bidder",
-    "former_surplus": 40963.82999999999,
-    "kill_label": "Sale cancelled/vacated",
-    "kill_signals": [
-      "sale_issue"
-    ],
-    "kill_detail": "sale vacated/cancelled (hard kill): 'Order to Cancel Sale Date'",
-    "docket_url": "https://www2.miamidadeclerk.gov/ocs/",
-    "source_url": "https://www.miamidade.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/30/2026"
-  },
-  {
-    "county_id": "cuyahoga-oh",
-    "county_name": "Cuyahoga",
-    "state": "OH",
-    "case_number": "CV24108141 (67305)",
-    "address": "Property Address:\t13418 HARPER ROAD",
-    "sale_date": "2026-11-09",
-    "sold_to": "Plaintiff",
-    "former_surplus": 34000.0,
-    "kill_label": "Debt exceeds sale",
-    "kill_signals": [
-      "motion_to_vacate"
-    ],
-    "kill_detail": "conservative debt $206,665 \u2265 sale $184,000 \u2014 NO surplus (principal $162,242 + interest $28,199 + junior $0 + buffer $16,224)",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=j6CP8XEN7CNFrqJ_49rFTXCvNidmlPNi_LGLTTpimFY1",
-    "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/09/2026"
-  },
-  {
     "county_id": "cuyahoga-oh",
     "county_name": "Cuyahoga",
     "state": "OH",
@@ -199,25 +249,26 @@
       "bankruptcy"
     ],
     "kill_detail": "conservative debt $207,488 \u2265 sale $142,400 \u2014 NO surplus (principal $166,130 + interest $24,746 + junior $0 + buffer $16,613)",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=qXtLrzfsYAiY6cTzljN6kXqlL69do16q7Dhb3m7Oaa81",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=qXtLrzfsYAiY6cTzljN6ka17mRV6-r3hKlkGTUm_Pvc1",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/30/2026"
   },
   {
-    "county_id": "duval-fl",
-    "county_name": "Duval",
-    "state": "FL",
-    "case_number": "16-2025-CA-005899-AXXX-MA",
-    "address": "6322 PEACOCK RIDGE DR",
-    "sale_date": "2026-11-09",
-    "sold_to": "3rd Party Bidder",
-    "former_surplus": 28048.440000000002,
-    "kill_label": "Surplus claim filed",
+    "county_id": "montgomery-oh",
+    "county_name": "Montgomery",
+    "state": "OH",
+    "case_number": "2026 CV 03373 (0)",
+    "address": "Property Address:\t401 SOUTH 4TH STREET",
+    "sale_date": "2026-11-13",
+    "sold_to": "Plaintiff",
+    "former_surplus": 25980.0,
+    "kill_label": "Sale vacated",
     "kill_signals": [
-      "surplus_claim_filed"
+      "sale_vacated",
+      "motion_to_vacate"
     ],
-    "kill_detail": "Docket checked. Surplus claim activity found: docket 'MOTION (HOME DEFENSE NOW'S) TO INTERVENE AND DISBURSE SURPLUS FUNDS'. Lead already being pursued.",
-    "docket_url": "https://core.duvalclerk.com/CoreCms.aspx?mode=PublicAccess",
-    "source_url": "https://www.duval.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/09/2026"
+    "kill_detail": "kill signal: sale_vacated",
+    "docket_url": "https://pro.mcohio.org/",
+    "source_url": "https://montgomery.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/13/2026"
   },
   {
     "county_id": "cuyahoga-oh",
@@ -231,7 +282,7 @@
     "kill_label": "Debt exceeds sale",
     "kill_signals": [],
     "kill_detail": "true surplus only $-31,780 after debt verification",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=DZRImqp_fnJ9jo7xUii4UAAhU9eAfhSH3S7orzAh91c1",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=DZRImqp_fnJ9jo7xUii4UBY6CT-O-lgQfkP5psl_EYA1",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/30/2026"
   },
   {
@@ -280,8 +331,25 @@
       "sale_vacated"
     ],
     "kill_detail": "conservative debt $143,742 \u2265 sale $118,600 \u2014 NO surplus (principal $120,105 + interest $11,627 + junior $0 + buffer $12,010)",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=HRRyd9mLZlw8wN6D6ot81n7vCzvrlHh2yYr8I0ZAfaM1",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=HRRyd9mLZlw8wN6D6ot81rjyflj7DED94l_FMaH15V81",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/23/2026"
+  },
+  {
+    "county_id": "montgomery-oh",
+    "county_name": "Montgomery",
+    "state": "OH",
+    "case_number": "2026 CV 02359 (0)",
+    "address": "Property Address:\t1026 MERRYWOOD DR",
+    "sale_date": "2026-11-20",
+    "sold_to": "Plaintiff",
+    "former_surplus": 17200.0,
+    "kill_label": "Debt exceeds sale",
+    "kill_signals": [
+      "motion_to_vacate"
+    ],
+    "kill_detail": "conservative debt $177,962 \u2265 sale $155,200 \u2014 NO surplus (principal $155,785 + interest $6,598 + junior $0 + buffer $15,578)",
+    "docket_url": "https://pro.mcohio.org/",
+    "source_url": "https://montgomery.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/20/2026"
   },
   {
     "county_id": "cuyahoga-oh",
@@ -297,7 +365,7 @@
       "sold_to_plaintiff"
     ],
     "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $15,766.",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=xyeUyOpz1ezKNcGivepzGAUE-ogONOiTY6VlaGyahzQ1",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=xyeUyOpz1ezKNcGivepzGIuVP3C7g6CyLjIx7fjwI5A1",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/16/2026"
   },
   {
@@ -314,7 +382,7 @@
       "sold_to_plaintiff"
     ],
     "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $15,433.",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=t39fUzvAFJZ_-e9WhoRH2xBFj2kSIXjEQ_wTf8M0Xrs1",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=t39fUzvAFJZ_-e9WhoRH2-KsmbV3EQ7pudHKGZLeVeI1",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/16/2026"
   },
   {
@@ -344,7 +412,7 @@
     "kill_label": "Debt exceeds sale",
     "kill_signals": [],
     "kill_detail": "true surplus only $-4,861 after debt verification",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=cQ-ujdMZ_BvBasQsKDhvNAK0j1eLF5CMnQTaMHWKbUU1",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=cQ-ujdMZ_BvBasQsKDhvNNq9mvr8vJbYpRGWzWYjfIw1",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/23/2026"
   },
   {
@@ -359,7 +427,7 @@
     "kill_label": "Debt exceeds sale",
     "kill_signals": [],
     "kill_detail": "conservative debt $123,005 \u2265 sale $110,100 \u2014 NO surplus (principal $103,701 + interest $8,933 + junior $0 + buffer $10,370)",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=wTVd9JZei34wdUqDo_v7Q3hZqaId401jGyQgO_yqh0Y1",
+    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=wTVd9JZei34wdUqDo_v7Q8w89smIufz7psv6JCA3Zr01",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/16/2026"
   }
 ]
