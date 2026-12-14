@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T03:11:53",
-  "total_leads": 38,
-  "total_leads_pre_filter": 39,
+  "generated_at": "2026-12-14T02:58:47",
+  "total_leads": 40,
+  "total_leads_pre_filter": 41,
   "killed_filtered_count": 1,
   "killed_shown_count": 20,
   "below_floor_filtered_count": 0,
@@ -14,20 +14,20 @@
   "confirmed_surplus_count": 0,
   "estimated_surplus_count": 0,
   "apparent_surplus_count": 33,
-  "unverified_count": 5,
+  "unverified_count": 7,
   "killed_count": 0,
   "red_count": 0,
   "pipeline_ready_count": 0,
   "pr_matched_count": 0,
-  "docket_matched_count": 14,
+  "docket_matched_count": 16,
   "by_state": {
     "FL": {
       "leads": 26,
       "surplus": 2079011.9199999995
     },
     "OH": {
-      "leads": 13,
-      "surplus": 452898.0
+      "leads": 15,
+      "surplus": 519819.22
     }
   },
   "by_county": [
@@ -56,20 +56,20 @@
       "top_lead": 177401.0
     },
     {
+      "county_id": "summit-oh",
+      "county_name": "Summit",
+      "state": "OH",
+      "leads": 8,
+      "surplus": 223621.22,
+      "top_lead": 49500.0
+    },
+    {
       "county_id": "hamilton-oh",
       "county_name": "Hamilton",
       "state": "OH",
       "leads": 2,
       "surplus": 160998.0,
       "top_lead": 90298.0
-    },
-    {
-      "county_id": "summit-oh",
-      "county_name": "Summit",
-      "state": "OH",
-      "leads": 6,
-      "surplus": 156700.0,
-      "top_lead": 49500.0
     },
     {
       "county_id": "cuyahoga-oh",
@@ -99,8 +99,8 @@
   "by_score": {
     "A+": 7,
     "A": 6,
-    "B": 12,
-    "C": 10
+    "B": 13,
+    "C": 11
   },
   "top_5_confirmed_leads": [],
   "top_5_estimated_leads": [],
