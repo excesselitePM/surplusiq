@@ -20,18 +20,18 @@
     "county_id": "cuyahoga-oh",
     "county_name": "Cuyahoga",
     "state": "OH",
-    "case_number": "CV24994631 (67982)",
-    "address": "1592 LANDER ROAD",
-    "sale_date": "2026-12-07",
+    "case_number": "CV25113701 (67881)",
+    "address": "16814 LARCHWOOD AVENUE",
+    "sale_date": "2026-11-30",
     "sold_to": "Plaintiff",
-    "former_surplus": 75264.18,
+    "former_surplus": 94328.0,
     "kill_label": "Sold to plaintiff",
     "kill_signals": [
       "sold_to_plaintiff"
     ],
-    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $75,264.",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=da8ipb4f_ToZvVv7qAc1D6AsaofIOtPdMwotZmc0_Fo1",
-    "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/07/2026"
+    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $94,328.",
+    "docket_url": "",
+    "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/30/2026"
   },
   {
     "county_id": "hamilton-oh",
@@ -68,19 +68,21 @@
     "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
   },
   {
-    "county_id": "cuyahoga-oh",
-    "county_name": "Cuyahoga",
-    "state": "OH",
-    "case_number": "CV25118465 (67701)",
-    "address": "",
-    "sale_date": "2026-11-23",
-    "sold_to": "3rd Party Bidder",
-    "former_surplus": 48433.0,
-    "kill_label": "Debt exceeds sale",
-    "kill_signals": [],
-    "kill_detail": "true surplus only $-31,325 after debt verification",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=chBGXtk-smCHzPxAidQurQrR1AdbljNDEYjf96tfiUw1",
-    "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/23/2026"
+    "county_id": "broward-fl",
+    "county_name": "Broward",
+    "state": "FL",
+    "case_number": "CACE-20-016936",
+    "address": "2501 NE 8 AVE",
+    "sale_date": "2026-12-15",
+    "sold_to": "Plaintiff",
+    "former_surplus": 54058.609999999986,
+    "kill_label": "Sold to plaintiff",
+    "kill_signals": [
+      "sold_to_plaintiff"
+    ],
+    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $54,059.",
+    "docket_url": "https://www.browardclerk.org/Web2/CaseSearchECA/Index/?AccessLevel=ANONYMOUS",
+    "source_url": "https://broward.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW"
   },
   {
     "county_id": "cuyahoga-oh",
@@ -96,7 +98,7 @@
       "sold_to_plaintiff"
     ],
     "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $47,750.",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=1pWf7e8UifS3n4VBkBDnc4zT8AtUcUu2voRNrXtCxhU1",
+    "docket_url": "",
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/23/2026"
   },
   {
@@ -164,23 +166,6 @@
     "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
   },
   {
-    "county_id": "cuyahoga-oh",
-    "county_name": "Cuyahoga",
-    "state": "OH",
-    "case_number": "CV25112439 (67698)",
-    "address": "",
-    "sale_date": "2026-11-23",
-    "sold_to": "Plaintiff",
-    "former_surplus": 18600.0,
-    "kill_label": "Debt exceeds sale",
-    "kill_signals": [
-      "sale_vacated"
-    ],
-    "kill_detail": "conservative debt $143,742 \u2265 sale $118,600 \u2014 NO surplus (principal $120,105 + interest $11,627 + junior $0 + buffer $12,010)",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=HRRyd9mLZlw8wN6D6ot81uF8a9xbYWySo2-45ZcZBOw1",
-    "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/23/2026"
-  },
-  {
     "county_id": "duval-fl",
     "county_name": "Duval",
     "state": "FL",
@@ -228,20 +213,5 @@
     "kill_detail": "conservative debt $55,521 \u2265 sale $45,300 \u2014 NO surplus (principal $48,960 + interest $1,665 + junior $0 + buffer $4,896)",
     "docket_url": "https://clerk.summitoh.net/PublicSite/CaseDetail.aspx",
     "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
-  },
-  {
-    "county_id": "cuyahoga-oh",
-    "county_name": "Cuyahoga",
-    "state": "OH",
-    "case_number": "CV25123527 (67705)",
-    "address": "Property Address:\t2923 FORTUNE AVE",
-    "sale_date": "2026-11-23",
-    "sold_to": "Plaintiff",
-    "former_surplus": 11200.0,
-    "kill_label": "Debt exceeds sale",
-    "kill_signals": [],
-    "kill_detail": "true surplus only $-4,861 after debt verification",
-    "docket_url": "https://cpdocket.cp.cuyahogacounty.gov/CV_CaseInformation_Summary.aspx?q=cQ-ujdMZ_BvBasQsKDhvNE2bLXmyrFwJ54KJOi_xpus1",
-    "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/23/2026"
   }
 ]
