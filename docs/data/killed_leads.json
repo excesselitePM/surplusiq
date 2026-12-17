@@ -34,57 +34,6 @@
     "source_url": "https://cuyahoga.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/30/2026"
   },
   {
-    "county_id": "hamilton-oh",
-    "county_name": "Hamilton",
-    "state": "OH",
-    "case_number": "A2504461 (12317)",
-    "address": "5133 WINTON RIDGE LANE",
-    "sale_date": "2026-11-18",
-    "sold_to": "Plaintiff",
-    "former_surplus": 73700.0,
-    "kill_label": "Sold to plaintiff",
-    "kill_signals": [
-      "sold_to_plaintiff"
-    ],
-    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $73,700.",
-    "docket_url": "",
-    "source_url": "https://hamilton.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=11/18/2026"
-  },
-  {
-    "county_id": "montgomery-oh",
-    "county_name": "Montgomery",
-    "state": "OH",
-    "case_number": "2026 CV 01621 (0)",
-    "address": "213 E DOROTHY LANE",
-    "sale_date": "2026-12-04",
-    "sold_to": "Plaintiff",
-    "former_surplus": 70400.0,
-    "kill_label": "Sold to plaintiff",
-    "kill_signals": [
-      "sold_to_plaintiff"
-    ],
-    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $70,400.",
-    "docket_url": "https://pro.mcohio.org/",
-    "source_url": "https://montgomery.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
-  },
-  {
-    "county_id": "summit-oh",
-    "county_name": "Summit",
-    "state": "OH",
-    "case_number": "CV2026020703 (11316)",
-    "address": "545 EAST AVENUE",
-    "sale_date": "2026-12-04",
-    "sold_to": "Plaintiff",
-    "former_surplus": 63284.380000000005,
-    "kill_label": "Sold to plaintiff",
-    "kill_signals": [
-      "sold_to_plaintiff"
-    ],
-    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $63,284.",
-    "docket_url": "https://clerk.summitoh.net/PublicSite/CaseDetail.aspx",
-    "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
-  },
-  {
     "county_id": "broward-fl",
     "county_name": "Broward",
     "state": "FL",
@@ -154,18 +103,16 @@
     "county_id": "summit-oh",
     "county_name": "Summit",
     "state": "OH",
-    "case_number": "CV2026031161 (11314)",
-    "address": "335 LLOYD STREET",
-    "sale_date": "2026-12-04",
-    "sold_to": "Plaintiff",
-    "former_surplus": 20640.0,
-    "kill_label": "Sold to plaintiff",
-    "kill_signals": [
-      "sold_to_plaintiff"
-    ],
-    "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $20,640.",
+    "case_number": "CV2026030978 (11388)",
+    "address": "397 SOUTH AVENUE",
+    "sale_date": "2026-12-11",
+    "sold_to": "3rd Party Bidder",
+    "former_surplus": 25100.0,
+    "kill_label": "Debt exceeds sale",
+    "kill_signals": [],
+    "kill_detail": "conservative debt $329,588 \u2265 sale $55,100 \u2014 NO surplus (principal $241,782 + interest $63,628 + junior $0 + buffer $24,178)",
     "docket_url": "https://clerk.summitoh.net/PublicSite/CaseDetail.aspx",
-    "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
+    "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/11/2026"
   },
   {
     "county_id": "duval-fl",
@@ -200,20 +147,5 @@
     "kill_detail": "Sold to plaintiff \u2014 no recoverable surplus for homeowner (SOP step 11). Apparent surplus was $12,967.",
     "docket_url": "",
     "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/08/2026"
-  },
-  {
-    "county_id": "summit-oh",
-    "county_name": "Summit",
-    "state": "OH",
-    "case_number": "CV2026073228 (11322)",
-    "address": "Property Address:\t1032 GEORGIA AVENUE",
-    "sale_date": "2026-12-04",
-    "sold_to": "3rd Party Bidder",
-    "former_surplus": 11300.0,
-    "kill_label": "Debt exceeds sale",
-    "kill_signals": [],
-    "kill_detail": "conservative debt $55,521 \u2265 sale $45,300 \u2014 NO surplus (principal $48,960 + interest $1,665 + junior $0 + buffer $4,896)",
-    "docket_url": "https://clerk.summitoh.net/PublicSite/CaseDetail.aspx",
-    "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
   }
 ]
