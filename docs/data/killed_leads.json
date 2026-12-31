@@ -113,6 +113,23 @@
     "source_url": "https://summit.sheriffsaleauction.ohio.gov/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/04/2026"
   },
   {
+    "county_id": "duval-fl",
+    "county_name": "Duval",
+    "state": "FL",
+    "case_number": "16-2026-CA-000149-AXXX-MA",
+    "address": "2504 E ARLEX DR",
+    "sale_date": "2026-12-14",
+    "sold_to": "3rd Party Bidder",
+    "former_surplus": 13659.679999999993,
+    "kill_label": "Surplus claim filed",
+    "kill_signals": [
+      "surplus_claim_filed"
+    ],
+    "kill_detail": "Docket checked. Surplus claim activity found: docket 'ANSWER TO COMPLAINT AND PETITION TO PARTICIPATE IN SURPLUS (DEFENDANT'S)'. Lead already being pursued.",
+    "docket_url": "https://core.duvalclerk.com/CoreCms.aspx?mode=PublicAccess",
+    "source_url": "https://www.duval.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AUCTIONDATE=12/14/2026"
+  },
+  {
     "county_id": "orange-fl",
     "county_name": "Orange",
     "state": "FL",
